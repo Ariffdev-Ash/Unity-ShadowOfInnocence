@@ -1,0 +1,23 @@
+.header {
+    font-size: 50px;
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/Abys-Regular.otf?fileID=12800000&guid=e4049d63ea4ae884e911a78b25626d89&type=3#Abys-Regular");
+}
+
+.button {
+    font-size: 30px;
+    width: 220px;
+    height: 80px;
+    align-self: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    margin-top: 50px;
+    left: -300px;
+    -unity-font-definition: url("project://database/Assets/UI%20Toolkit/Abys-Regular.otf?fileID=12800000&guid=e4049d63ea4ae884e911a78b25626d89&type=3#Abys-Regular");
+    transition-duration: 0.3s;
+}
+
+.button :hover {
+    scale: 1.2 1.2;
+}

@@ -1,0 +1,9 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MainMenuStyle.uss?fileID=7433441132597879392&amp;guid=1593ef0cdb03f2a459b37879a8ae78b9&amp;type=3#MainMenuStyle" />
+    <engine:VisualElement name="Container" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI%20Toolkit/mainscreen.png?fileID=2800000&amp;guid=c622675fc920303448b792d7ed2f685f&amp;type=3#mainscreen&quot;);">
+        <engine:Label text="Shadow of innocence" class="header" style="align-self: center; margin-top: 50px; font-size: 110px; background-color: rgba(255, 255, 255, 0); color: rgb(255, 255, 255); left: -300px;" />
+        <engine:Button text="Start&#10;" name="StartGameButton" class="button" />
+        <engine:Button text="Settings" name="Settings" class="button" />
+        <engine:Button text="Exit&#10;" name="Exit" class="button" />
+    </engine:VisualElement>
+</engine:UXML>
